@@ -34,7 +34,7 @@ cd vobiz-sip-ai-platforms
 
 Open the folder of your platform and follow its README. You need a Vobiz account with a phone number and an [outbound trunk](https://www.vobiz.ai/docs/platform/sip/outbound-trunks).
 
-Building your own agent instead? See the LiveKit examples for [calls in](https://github.com/vobiz-ai/Livekit-vobiz-inbound) and [calls out](https://github.com/vobiz-ai/LiveKit-Vobiz-Outbound), or the [Pipecat example](https://github.com/vobiz-ai/Vobiz-X-Pipecat).
+Building your own agent instead? See the LiveKit examples for [calls in](https://github.com/vobiz-ai/vobiz-livekit-inbound) and [calls out](https://github.com/vobiz-ai/vobiz-livekit-outbound), or the [Pipecat example](https://github.com/vobiz-ai/vobiz-pipecat-agent).
 
 ## Run the tests
 
